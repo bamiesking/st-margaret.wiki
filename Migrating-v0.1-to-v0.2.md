@@ -1,4 +1,4 @@
-There are some back-end changes required in order to transition from v0.x to v1.0 of the front-end database. First, create a copy of the current back-end as a backup. Then, open the back-end database (you may need to enter a password) then follow the steps below:
+There are some back-end changes required in order to transition from v0.1 to v0.2 of the front-end database. First, create a copy of the current back-end as a backup. Then, open the back-end database (you may need to enter a password) then follow the steps below:
 
 1. Rename the table 'Benefits' to 'Benefits Types'
 2. Copy and paste the 'Outcomes' table, and call it 'Benefits'
